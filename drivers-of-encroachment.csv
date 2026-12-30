@@ -1,0 +1,9 @@
+rank,driver,strongly_agree,agree,neutral,disagree,strongly_disagree,weighted_mean_as_reported,decision,source
+1,Urbanization,148,62,5,6,4,4.52,Accepted,Project Table 7
+2,Population growth,138,68,8,7,4,4.44,Accepted,Project Table 7
+3,Industrialization,122,72,14,10,7,4.28,Accepted,Project Table 7
+4,Housing demand,108,78,16,13,10,4.06,Accepted,Project Table 7
+5,Infrastructure development,98,84,18,15,10,3.94,Accepted,Project Table 7
+6,Government policies,88,82,22,18,15,3.72,Accepted,Project Table 7
+7,Economic opportunities,84,80,26,20,15,3.64,Accepted,Project Table 7
+8,Land tenure system,72,76,30,25,22,3.34,Accepted,Project Table 7

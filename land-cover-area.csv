@@ -1,0 +1,21 @@
+year_as_reported,land_cover_class,area_km2,percentage_of_total,total_area_km2,source,note
+1988,Agricultural land,476.53,55.86,852.83,Project Table 6,
+1988,Urban/built-up area,63.26,7.42,852.83,Project Table 6,
+1988,Bare ground,286.73,33.62,852.83,Project Table 6,
+1988,Rock outcrops,18.24,2.14,852.83,Project Table 6,
+1988,Water body,8.07,0.95,852.83,Project Table 6,
+1998,Agricultural land,580.49,68.06,852.83,Project Table 6,
+1998,Urban/built-up area,122.42,14.36,852.83,Project Table 6,
+1998,Bare ground,118.35,13.88,852.83,Project Table 6,
+1998,Rock outcrops,18.24,2.14,852.83,Project Table 6,
+1998,Water body,13.33,1.56,852.83,Project Table 6,
+2008,Agricultural land,170.92,23.3,733.56,Project Table 6,Check total: 2008 total differs from other years in the project table.
+2008,Urban/built-up area,285.61,38.94,733.56,Project Table 6,Check total: 2008 total differs from other years in the project table.
+2008,Bare ground,257.68,35.13,733.56,Project Table 6,Check total: 2008 total differs from other years in the project table.
+2008,Rock outcrops,11.24,1.53,733.56,Project Table 6,Check total: 2008 total differs from other years in the project table.
+2008,Water body,8.11,1.11,733.56,Project Table 6,Check total: 2008 total differs from other years in the project table.
+2018,Agricultural land,78.57,9.21,852.83,Project Table 6,
+2018,Urban/built-up area,384.91,45.13,852.83,Project Table 6,
+2018,Bare ground,362.98,42.56,852.83,Project Table 6,
+2018,Rock outcrops,18.24,2.14,852.83,Project Table 6,
+2018,Water body,8.13,0.95,852.83,Project Table 6,
